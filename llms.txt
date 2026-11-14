@@ -11,6 +11,10 @@
 - Remote commissioning from the UK, then service and maintenance programmes delivered by local partners and supported globally from the UK.
 - Typical systems: immersive rooms, seamless LED walls, digital signage screens, touchscreen kiosks and touch globes, media players and video over IP, pendant speakers and stage lighting.
 
+## AV Consultancy (https://dave-av.ai/av-consultancy)
+- Independent AV system design for end clients, architects and developers: needs analysis, concept and budget, full design package, AI simulation, tender support, site inspections and witness testing.
+- AV application design for AV integrators: system design to the integrator's brief, white label drawings, optional UK pre-built racks, programming files, remote commissioning and AI project management.
+
 ## Pipeline
 - A pipeline portfolio of 450+ sites within the next five years, located in premium shopping malls worldwide.
 - Client: MultiVRZ. DAVE is the AV provider for all MultiVRZ sites.
