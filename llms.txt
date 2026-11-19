@@ -18,6 +18,7 @@
 ## Working with DAVE
 - DAVE is recruiting AV integration partners for installation, service and maintenance in Europe, Asia Pacific, the GCC, the USA and Canada.
 - Technology partners: Samsung, LG, Bose, Biamp, Q-SYS, Pufferfish, Netgear, HIVE, Turtle AV. Midwich Group is the distribution and logistics partner.
+- Company: DAVE-AV-LTD, registered in Scotland, company no. SC909600. Registered office: 1 Corra Home Farm, Sandilands, Lanark ML11 9EY, United Kingdom.
 - Contact: sales@dave-av.ai
 - Website: https://dave-av.ai/
 - Client portal: https://portal.dave-av.ai/
