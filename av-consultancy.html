@@ -91,7 +91,8 @@ section { padding-block: clamp(56px, 6.5vw, 92px); }
 .portal { display: inline-flex; align-items: center; gap: 7px; color: var(--muted); text-decoration: none; font-size: .88rem; }
 .portal:hover { color: var(--cyan); }
 @media (max-width: 480px) { .nav .portal span { display: none; } }
-@media (max-width: 900px) { .nav ul { display: none; } }
+@media (max-width: 900px) { .nav ul li:not(.keep) { display: none; } }
+@media (max-width: 480px) { .nav .btn { display: none; } }
 
 /* ---------- Hero globe ---------- */
 .hero { position: relative; min-height: 100svh; display: grid; align-items: center; overflow: hidden; isolation: isolate; padding-block: 96px 40px; }
@@ -245,6 +246,7 @@ fieldset { border: 0; padding: 0; margin: 0; display: grid; gap: 10px; }
 footer { border-top: 1px solid var(--line); padding-block: 36px; font-size: .85rem; color: var(--muted); }
 footer .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
 footer .logo-mark { height: 34px; }
+footer .legal { display: block; margin-top: 20px; font: 400 .7rem/1.6 var(--f-mono); letter-spacing: .04em; color: var(--muted); opacity: .75; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } html { scroll-behavior: auto; } }
 
@@ -456,6 +458,7 @@ footer .logo-mark { height: 34px; }
         <div><span>Email</span><strong><a href="mailto:sales@dave-av.ai" style="color:inherit">sales@dave-av.ai</a></strong></div>
         <div><span>Design and project management</span><strong>United Kingdom</strong></div>
         <div><span>Headquarters</span><strong>Dubai, United Arab Emirates</strong></div>
+        <div><span>UK office</span><strong>1 Corra Home Farm, Sandilands, Lanark ML11 9EY</strong></div>
       </div>
     </div>
   </section>
@@ -467,6 +470,7 @@ footer .logo-mark { height: 34px; }
     <span>© <span id="yr">2026</span> DAVE AV Consultancy · Dubai, UAE</span>
     <a class="portal" href="https://portal.dave-av.ai" rel="noopener"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path d="M4 7V5a4 4 0 0 1 8 0v2" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="2.5" y="7" width="11" height="8" rx="1.5" fill="currentColor"/></svg><span>Portal login</span></a>
   </div>
+  <div class="wrap legal">DAVE-AV-LTD · Registered in Scotland, company no. SC909600 · Registered office: 1 Corra Home Farm, Sandilands, Lanark ML11 9EY, United Kingdom</div>
 </footer>
 <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
 </body>
