@@ -80,6 +80,8 @@ section { padding-block: clamp(56px, 6.5vw, 92px); }
 .logo { display: flex; align-items: center; text-decoration: none; }
 .logo-mark { height: 46px; width: auto; display: block; }
 .nav ul { display: flex; gap: 28px; list-style: none; margin: 0; padding: 0; font-size: .92rem; }
+.nav ul a, .nav .portal, .nav .btn { white-space: nowrap; }
+@media (max-width: 1180px) { .nav ul { gap: 16px; font-size: .86rem; } .nav .wrap { gap: 16px; } .nav-actions { gap: 12px; } }
 .nav ul a { text-decoration: none; color: var(--muted); }
 .nav ul a:hover { color: var(--text); }
 .btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 2px; font: 600 .95rem/1 var(--f-body); text-decoration: none; border: 1px solid var(--cyan); background: var(--cyan); color: var(--ink); cursor: pointer; transition: transform .2s, background .2s, box-shadow .2s; }
@@ -302,7 +304,9 @@ footer .legal { display: block; margin-top: 20px; font: 400 .7rem/1.6 var(--f-mo
     <a class="logo" href="/" aria-label="DAVE home"><svg class="logo-mark" viewBox="60 100 1125 975" role="img" aria-label="DAVE"><path fill="var(--white)" fill-rule="evenodd" d="M105 105H470Q615 105 615 250V385Q615 528 470 528H105ZM197 187V446H460Q535 446 535 370V262Q535 187 460 187Z"/><polygon fill="var(--cyan)" points="618,528 845,105 940,105 1178,528 1078,528 890,205 720,528"/><rect fill="var(--cyan)" x="62" y="603" width="1123" height="12"/><polygon fill="var(--cyan)" points="100,682 205,682 380,990 545,682 648,682 440,1072 315,1072"/><polygon fill="var(--white)" points="712,682 1158,682 1158,757 798,757 798,830 1118,830 1118,910 798,910 798,993 1158,993 1158,1072 712,1072"/></svg></a>
     <ul>
       <li><a href="/#delivery">How we deliver</a></li>
+      <li><a href="/#pipeline">Pipeline</a></li>
       <li class="keep"><a href="/av-consultancy" aria-current="page">AV Consultancy</a></li>
+      <li><a href="/#ai-apps">AI apps</a></li>
       <li><a href="/#integrators">Integrators</a></li>
       <li><a href="/#partners">Partners</a></li>
     </ul>
